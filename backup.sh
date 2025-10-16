@@ -31,3 +31,4 @@ fi
 find "$BACKUP_DIR" -name "backup_*.zip" -type f -mtime +7 -exec rm {} \;
 echo "[$(date '+%Y-%m-%d %H:%M:%S')] INFO: Old backups cleaned up." >> "$LOG_FILE"
 
+#test commit
